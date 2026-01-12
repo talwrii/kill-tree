@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kill-tree"
+version = "0.1.0"
+description = "Kill a process and all its descendants - because Unix forgot"
+readme = "README.md"
+requires-python = ">=3.7"
+license = "MIT"
+keywords = ["process", "kill", "tree", "signal", "unix", "linux"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+kill-tree = "kill_tree.main:main"
+
+[project.urls]
+Homepage = "https://github.com/talwrii/kill-tree"
+
+[tool.hatch.build.targets.wheel]
+packages = ["kill_tree"]
